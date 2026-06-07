@@ -1,0 +1,6 @@
+# Lista de Tarefas
+
+[ ] Aprender o que é GitHub
+[ ] Criar meu primeiro repositório
+[ ] Abrir meu primeiro Pull Request
+[ ] Celebrar!
