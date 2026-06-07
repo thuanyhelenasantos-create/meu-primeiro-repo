@@ -1,6 +1,11 @@
 # Lista de Tarefas
 
-[ ] Aprender o que é GitHub
-[ ] Criar meu primeiro repositório
+[x] Aprender o que é GitHub
+[x] Criar meu primeiro repositório
 [ ] Abrir meu primeiro Pull Request
 [ ] Celebrar!
+
+## Próximos passos
+
+[ ] Convidar alguém para colaborar
+[ ] Criar uma nova funcionalidade
